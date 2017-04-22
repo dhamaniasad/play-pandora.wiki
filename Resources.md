@@ -1,0 +1,3 @@
+## Accessing Play Music
+[playmusic node package](https://github.com/jamon/playmusic) - Allows Playlist and Playlist entry access. Caveat is that is requires the less secure access setting, the username/password, and that a device must be registered with Google Play which the library will masquerade as. 
+This seems to be our best bet though. We can store the credentials temporarily on the browser side, and discard ASAP. 
